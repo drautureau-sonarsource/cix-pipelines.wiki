@@ -1,3 +1,3 @@
-* We cannot have parallels of parallels
+* We cannot have parallel of parallels or long living parallel
 * Classic UI: History of pipeline (at the project level) is not well shown when the stages change (not an issued with Blue Ocean as it does not exist)
 * pre section does not exist for now (same as [post section](https://jenkins.io/doc/book/pipeline/syntax/#post)). Would be great to avoid the creation of a Stage before a parallel to send started notification to BURGR. Maybe fixed in [JENKINS-38153](https://issues.jenkins-ci.org/browse/JENKINS-38153) or create a plugin for that that could be run inside the JVM of Jenkins to avoid to use a slave
